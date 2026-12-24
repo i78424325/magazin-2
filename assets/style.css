@@ -1115,3 +1115,4 @@ body.has-buybar{padding-bottom:calc(140px + env(safe-area-inset-bottom))}
 .lg-box{white-space:nowrap}
 @media (max-width:599px){.concept span{display:none}.concept .cn-back{margin-right:auto}}
 @media (max-width:430px){.lg-sub{display:none}}
+@media (min-width:900px) and (max-width:1199px){.lg-sub,.phone-top{display:none}}
